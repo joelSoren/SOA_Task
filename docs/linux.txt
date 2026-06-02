@@ -1,0 +1,6 @@
+Linux is an open source Operating System widely used for servers, cloud platform development environment and CyberSecurity because of it's stability. 
+
+Three commands that learnt are :- 
+ 1. mkdir - makes directory or file 
+ 2. ls - shows the files inside the active directory 
+ 3. cd - allows you to access a directory. 

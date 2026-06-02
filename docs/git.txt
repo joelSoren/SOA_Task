@@ -1,0 +1,14 @@
+What is Git? 
+Git is a free open source version control system designed to track and manage ver file collections over time. 
+
+Why is git  useful? 
+ Git is useful because it tracks every change made for your files to easily review history and instantly undo mistakes
+ It enables:-
+- Smooth Collaboration 
+- Version control 
+- Isolated experimentation
+- Backup capability
+
+Difference between Git and GitHub? 
+ Git is a local software, while GitHub is an online repository. 
+ Git is a tool while GitHub is a platform. 
