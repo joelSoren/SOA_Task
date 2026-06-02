@@ -1,6 +1,6 @@
 My top 5 learnings of today were: 
- 1. What is git[C[C[CGit and Linux? 
+ 1. What is Git and Linux? 
  2. How to use Git? 
- 3. How to use CLI in Linux? 
- 4. How to make a repo 
- 5. How to make a branch in git
+ 3. How to use Linux Command Line Interface (CLI)? 
+ 4. How to make a repository? 
+ 5. How to raise a pull request? 
